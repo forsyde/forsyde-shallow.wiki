@@ -27,3 +27,4 @@ Contains a (reduced) core library of the ForSyDe-Shallow project, i.e. all the m
    - [ ] `UT`, formerly `Untimed`: I am not sure whether it has been validated.Usage needs to be discussed. Nevertheless, it still needs some testing.
    - [ ] `DT`?: is a simplified version of `CT`, i.e. carrying values instead of functions, required? If so, implementing it should not be that difficult.
 
+_(TODO: finish wiki page)_
