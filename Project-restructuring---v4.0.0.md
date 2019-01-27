@@ -1,0 +1,1 @@
+Here are the main proposals for restructuring the `forsyde-shallow` project and the satellite projects for the next major release (4.0.0)
