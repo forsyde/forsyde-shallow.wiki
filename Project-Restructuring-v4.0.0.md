@@ -67,3 +67,5 @@ This package shall contain the design libraries with useful modeling blocks, hel
  * all the other modules and functions migrated from `ForSyDe.Shallow.MoC` should also find a place here. Maybe `ForSyDe.Shallow.Blocks` (very uninspired name...)
 
 ## `forsyde-shallow-examples`
+
+The examples package is currently a strange one... As it is right now it is not very maintainable since _all_ examples depend on any slight modification of the previous two libraries. It is not extremely elegant either: e.g. importing `ForSyDe.Shallow.Example.Heterogeneous.ASKTransceiver.Main` is quite a mouthful! I propose this project to be a collection of _minimal_ Stack/Cabal sandboxes paired with their appropriate dependency, and some documentation material. Sure, very small examples like `TrafficLight` or `FibonacciRabbits` can be grouped into one `Schoolbook` or `GettingStarted` project if needed... Yet any serious application like `ASKTransciever`, `AESA`, and future to come, needs its own environment. 
